@@ -1,0 +1,11 @@
+streamlit==1.31.0
+opencv-python==4.9.0.80
+google-generativeai==0.3.2
+sounddevice==0.4.6
+numpy==1.26.3
+pandas==2.2.0
+reportlab==4.0.9
+matplotlib==3.8.3
+Pillow==10.2.0
+jupyter==1.0.0
+nbconvert==7.16.0

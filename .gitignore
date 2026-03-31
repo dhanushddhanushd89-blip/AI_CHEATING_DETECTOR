@@ -1,0 +1,49 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ProctorAI - DO NOT UPLOAD THESE
+evidence/
+audio_recordings/
+*.jpg
+*.png
+*.mp4
+*.avi
+*.mkv
+*.log
+
+# API Keys - NEVER UPLOAD!
+.env
+*.key
+*.secret
+api_key.txt
+credentials.json
+
+# Jupyter
+.ipynb_checkpoints/
